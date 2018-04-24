@@ -1,0 +1,1 @@
+Bạn có thể xem tài liệu trên SlideShare: [https://www.slideshare.net/thanhitvnhy/ti-liu-hng-dn-s-dng-phn-mm-vtiger-crm-ting-vit](https://www.slideshare.net/thanhitvnhy/ti-liu-hng-dn-s-dng-phn-mm-vtiger-crm-ting-vit)
